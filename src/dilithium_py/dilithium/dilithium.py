@@ -189,7 +189,7 @@ class Dilithium:
         # Expand with an XOF (SHAKE256)
         seed_bytes = self._h(zeta, 128)
 
-        # Split bytes into suitible chunks
+        # Split bytes into suitable chunks
         rho, rho_prime, K = seed_bytes[:32], seed_bytes[32:96], seed_bytes[96:]
 
         # Generate matrix A ∈ R^(kxl) in the NTT domain
